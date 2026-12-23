@@ -30,14 +30,16 @@ Eseguiti sul PC Windows, sulla build di produzione. "Telefono" è un Pixel 7 **s
 
 **Due anni di dati (circa 15.400 record).** Sblocco 1,4–2 s sul PC e 2,6–8,1 s con processore rallentato di 4 volte. Statistiche su due anni: circa 0,5 s e 1–1,9 s.
 
+## Versione pubblicata (23/12/2026)
+Pubblicazione da GitHub Actions riuscita. Su https://avode05.github.io/nutritrack/, PC e telefono simulato: creazione del diario, 671 alimenti, lettura da Open Food Facts, riapertura e sblocco senza rete, nessun errore. L'app contatta solo il proprio indirizzo e Open Food Facts.
+
 ## NON verificato
 | Cosa | Perché |
 |---|---|
-| Telefono Android reale: installazione, fotocamera, tastiera, notifiche, tempi | serve HTTPS, quindi la pubblicazione |
+| Telefono Android reale: installazione, fotocamera, tastiera, notifiche, tempi | ora possibile, da fare sul tuo telefono |
 | Riconoscimento delle foto con il modello vero | richiede un download di 60 MB non ancora autorizzato |
 | Notifiche e file `.ics` nel calendario | la logica c'è, l'arrivo non è provato |
 | Aggiornamento da una versione all'altra | previsto in Fase 3 |
-| Esecuzione su GitHub Actions | flusso mai avviato |
 | Schermate viste ma non usate dai test | filtri delle ricette, spostamento di pasti e riquadri, unità kJ/libbre/pollici, misure personalizzate, note del giorno, confronti a date libere |
 | Firefox, Safari, lettori di schermo | non provati |
 
