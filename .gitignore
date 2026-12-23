@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.backup/
+test-results/
+playwright-report/
+*.log
+.env*
+# Backup ed esportazioni personali: mai nel repository
+nutritrack-*.json
+nutritrack-*.csv
+*.ics
+.claude/

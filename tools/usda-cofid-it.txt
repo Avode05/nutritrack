@@ -1,0 +1,30 @@
+#verdura
+11952=Radicchio crudo;11096=Cime di rapa crude;11097=Cime di rapa cotte;11152=Cicoria (foglie) cruda;11147=Bietole crude;11148=Bietole cotte;11116=Pak choi crudo;11119=Cavolo cinese crudo;11241=Cavolo rapa crudo;11238=Funghi shiitake crudi;11265=Funghi portobello crudi;11239=Finferli (gallinacci) crudi;11987=Funghi pleurotus crudi;11416=Fiori di zucca crudi;11167=Mais dolce crudo;11168=Mais dolce bollito;11278=Okra (gombo) cruda;11591=Crescione crudo;11446=Alga nori cruda;11669=Alga wakame cruda;11667=Alga spirulina secca;11886=Succo di pomodoro
+#legumi
+16019=Fagioli borlotti secchi?;16020=Fagioli borlotti cotti?;16014=Fagioli neri secchi;16015=Fagioli neri cotti;16001=Fagioli azuki secchi;16002=Fagioli azuki cotti;16062=Fagioli dall'occhio secchi;16063=Fagioli dall'occhio cotti;16080=Fagioli mung secchi;16081=Fagioli mung cotti;16077=Lupini cotti;16108=Soia secca;16109=Soia cotta;11212=Edamame cotti;16112=Miso
+#frutta
+9159=Lime;9083=Ribes nero;9107=Uva spina;9190=More di gelso;9139=Guava;9277=Platano maturo crudo;9278=Platano maturo cotto al forno;9078=Mirtilli rossi americani (cranberry);9079=Cranberry essiccati zuccherati;9063=Amarene;9149=Kumquat (mandarino cinese);9060=Carambola;9011=Mele essiccate;9246=Pesche essiccate;9259=Pere essiccate;9421=Datteri medjool;9019=Purea di mele senza zucchero
+#frutta secca e semi
+12142=Noci pecan;12195=Burro di mandorle;2033=Semi di papavero;19400=Chips di banana
+#pasta, riso e cereali
+11-878=Riso Arborio crudo;11-879=Riso Arborio bollito;20141=Farro spelta cotto;20032=Miglio cotto;20010=Grano saraceno tostato cotto;20038=Avena in chicchi;20062=Segale in chicchi;20001=Amaranto crudo;20002=Amaranto cotto;20142=Teff crudo;20143=Teff cotto;20067=Sorgo;20138=Grano khorasan (Kamut) crudo;20139=Grano khorasan (Kamut) cotto;20088=Riso selvatico crudo;20089=Riso selvatico cotto;20068=Tapioca in perle;19034=Popcorn senza grassi
+#pane e farine
+20063=Farina di segale scura;20064=Farina di segale media;20132=Farina d'avena;16115=Farina di soia intera
+#carne
+10219=Maiale macinato crudo;10220=Maiale macinato cotto;5305=Tacchino macinato crudo;5306=Tacchino macinato cotto;17168=Capra cruda;17169=Capra arrosto;17170=Cavallo crudo;17171=Cavallo arrosto;17164=Cervo crudo;17165=Cervo arrosto;17158=Cinghiale crudo;17159=Cinghiale arrosto;5157=Quaglia con pelle cruda;5151=Faraona con pelle cruda;5146=Oca con pelle cruda;13321=Cuore di manzo crudo;13322=Cuore di manzo cotto;13323=Rognone di manzo crudo;13339=Lingua di manzo cruda;10110=Fegato di maiale crudo;17202=Fegato di vitello crudo
+#salumi
+7024=Würstel di pollo;19-516=Chorizo
+#pesce e frutti di mare
+15031=Cernia cruda;15032=Cernia cotta;15101=Dentice (lutiano) crudo?;15055=Cefalo crudo;15036=Halibut crudo;15037=Halibut cotto;15039=Aringa cruda;15025=Anguilla cruda;15076=Salmone selvaggio crudo;15209=Salmone selvaggio cotto;15028=Platessa e sogliola crude?;15029=Platessa e sogliola cotte?;15060=Pesce persico crudo;15008=Carpa cruda;15104=Storione crudo;15012=Caviale;15054=Rana pescatrice cruda;15065=Merluzzo carbonaro crudo;15261=Tilapia cruda;15262=Tilapia cotta;15167=Ostriche crude;15172=Capesante crude;15139=Granchio blu crudo;15154=Aragosta cruda;15147=Astice crudo;15148=Astice cotto;90560=Lumache crude;16-405=Bastoncini di merluzzo cotti*
+#uova
+1140=Uovo di quaglia;1138=Uovo di anatra
+#latte e derivati
+1109=Latte di pecora;1108=Latte di bufala;1095=Latte condensato zuccherato;1091=Latte scremato in polvere;1012=Fiocchi di latte;1017=Formaggio spalmabile;1018=Edam;1039=Roquefort;1056=Panna acida;12-496=Halloumi
+#oli e condimenti
+4044=Olio di soia;4055=Olio di palma;4058=Olio di sesamo;4517=Olio di vinaccioli;4581=Olio di avocado;4528=Olio di noci;4582=Olio di colza (canola);1003=Burro chiarificato;1001=Burro salato;2045=Aneto fresco;2049=Timo fresco;2042=Timo secco;2064=Menta piperita fresca;2065=Menta verde fresca;2038=Salvia secca;2004=Alloro secco;2010=Cannella in polvere;2043=Curcuma in polvere;2015=Curry in polvere;2028=Paprica;2030=Pepe nero;2025=Noce moscata;2014=Cumino in semi;2037=Zafferano;2011=Chiodi di garofano;2018=Semi di finocchio;2031=Pepe di Cayenna;2024=Senape in semi macinata;2050=Estratto di vaniglia;2055=Rafano (cren) pronto;11156=Erba cipollina fresca;11165=Coriandolo fresco;12-547=Tzatziki;17-797=Guacamole fatto in casa
+#dolci e zuccheri
+19304=Melassa;19912=Sciroppo d'agave;19303=Marmellata di arance;19107=Caramelle dure;19116=Marshmallow;12-562=Cheesecake fatta in casa*
+#bevande
+9152=Succo di limone;9135=Succo d'uva;9404=Succo di pompelmo rosa;9442=Succo di melograno;11655=Succo di carota;12119=Acqua di cocco;14278=Tè verde;14545=Camomilla;14037=Superalcolici 40% (gin, rum, vodka, whisky)
+#piatti
+19-481=Lasagne fatte in casa*;11-999=Risotto in bianco fatto in casa;19-566=Risotto con pollo fatto in casa;17-810=Minestrone fatto in casa;17-808=Zuppa di lenticchie fatta in casa;17-684=Zuppa di verdure fatta in casa;15-649=Insalata di riso fatta in casa;15-874=Insalata di patate con maionese;15-871=Insalata greca;15-659=Ratatouille fatta in casa;15-708=Cannelloni agli spinaci fatti in casa*;19-609=Moussaka fatta in casa*;19-583=Goulash fatto in casa*;19-478=Chili con carne fatto in casa;15-795=Falafel fritti fatti in casa*;12-957=Tortilla di patate fatta in casa;12-952=Quiche lorraine fatta in casa*;16-361=Sushi nigiri al salmone;16-362=Sushi nigiri al tonno;15-617=Sushi con verdure

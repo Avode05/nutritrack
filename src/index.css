@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme inline {
+  --color-bg: var(--bg); --color-card: var(--card); --color-ink: var(--ink); --color-soft: var(--soft); --color-line: var(--line); --color-well: var(--well);
+  --color-brand: var(--brand); --color-on-brand: var(--on-brand); --color-tint: var(--tint);
+  --color-warn: var(--warn); --color-bad: var(--bad); --color-ok: var(--ok);
+  --color-protein: var(--protein); --color-carbs: var(--carbs); --color-fat: var(--fat); --color-fiber: var(--fiber);
+}
+:root {
+  color-scheme: light;
+  --bg: #f7f5f7; --card: #fff; --ink: #271a24; --soft: #6b5c67; --line: #e4dde2; --well: #f0ebef;
+  --brand: #7a2456; --on-brand: #fff; --tint: #f6e6ef;
+  --glass: linear-gradient(135deg, #ffffffd9, #ffffff8c); --bar: #ffffffa6; --bar-solid: #fbf6fa; --sheet: #fbf6fae6; --lens: inset 0 1px 0 #fff, inset 0 0 0 1px #ffffffb3, 0 0 0 1px #7a24561a, 0 10px 30px #5a1f4214;
+  --au1: #f3b6d3; --au2: #b9d8ff; --au3: #ffd9a8;
+  --warn: #8a5300; --bad: #b3261e; --ok: #006b2d;
+  --protein: #257de0; --carbs: #f2a600; --fat: #f47230; --fiber: #00b894;
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #100b13; --card: #1f1a21; --ink: #f7f1f5; --soft: #cbbec7; --line: #ffffff24; --well: #ffffff14;
+  --brand: #eb9cc8; --on-brand: #34061f; --tint: #ffffff29;
+  --glass: linear-gradient(135deg, #ffffff24, #ffffff0d); --bar: #1c1222a6; --bar-solid: #21162af7; --sheet: #170f1ce0; --lens: inset 0 1px 0 #ffffff52, inset 0 0 0 1px #ffffff1f, inset 0 -1px 0 #ffffff14, 0 10px 30px #00000059;
+  --au1: #7a245699; --au2: #0f5e6b80; --au3: #8a4a0f66;
+  --warn: #f3b75c; --bad: #ff9c92; --ok: #6fd58d;
+  --protein: #338ced; --carbs: #d28e05; --fat: #e76624; --fiber: #00a888;
+}
+@layer base {
+  html { background: var(--bg); color: var(--ink); font-family: 'Segoe UI Variable Text', 'Segoe UI', Roboto, system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+  h1, h2, h3 { font-family: 'Segoe UI Variable Display', 'Segoe UI', Roboto, system-ui, sans-serif; text-wrap: balance; }
+  button, [role='button'], summary, select { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: 0.5; }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+  dialog::backdrop { background: rgb(20 8 16 / 0.5); }
+  input, select, textarea { font-size: 16px; } /* sotto i 16px il telefono ingrandisce la pagina */
+}
+@utility num { font-variant-numeric: tabular-nums; }
+@utility field { width: 100%; min-height: 44px; border: 1px solid var(--line); border-radius: 22px; background: var(--well); color: var(--ink); padding: 8px 12px; }
+/* ===== Liquid Glass, come in MyNbaPrediction: sfocatura solo su barre e finestre; le schede hanno riflesso e bordo di luce,
+   perché dietro non c'è nulla da sfocare e rallenterebbero il telefono ===== */
+body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(60vmax 50vmax at 8% 0%, var(--au1), transparent 70%), radial-gradient(55vmax 50vmax at 100% 35%, var(--au2), transparent 70%), radial-gradient(60vmax 45vmax at 20% 105%, var(--au3), transparent 70%); }
+.glass { background: var(--glass); box-shadow: var(--lens); }
+.glass-bar { background: linear-gradient(#ffffff1f, #ffffff08), var(--bar); box-shadow: var(--lens); -webkit-backdrop-filter: blur(24px) saturate(180%); backdrop-filter: blur(24px) saturate(180%); }
+.glass-sheet { background: var(--sheet); box-shadow: var(--lens); -webkit-backdrop-filter: blur(30px) saturate(170%); backdrop-filter: blur(30px) saturate(170%); }
+.btn-glass { background-color: var(--well); box-shadow: var(--lens); }
+.btn-glow { box-shadow: inset 0 1px 0 #ffffff8c, 0 6px 20px color-mix(in srgb, var(--brand) 30%, transparent); }
+.pill-on { background: var(--tint); box-shadow: var(--lens); }
+.glass-text { width: fit-content; background: linear-gradient(var(--ink) 40%, color-mix(in srgb, var(--ink) 55%, var(--brand)) 58%, color-mix(in srgb, var(--ink) 85%, var(--brand)) 92%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.field option { background: var(--card); color: var(--ink); }
+.switch { appearance: none; flex: none; width: 46px; height: 26px; border-radius: 99px; background: var(--well); box-shadow: inset 0 0 0 1px var(--soft); transition: background-color 0.2s; }
+.switch::before { content: ''; display: block; width: 24px; height: 20px; margin: 3px; border-radius: 99px; background: #fff; box-shadow: 0 1px 5px #00000080; transition: transform 0.2s; }
+.switch:checked { background: var(--brand); }
+.switch:checked::before { transform: translateX(16px); }
+/* Android: stesso aspetto senza sfocatura dal vivo, che il telefono rifarebbe a ogni fotogramma */
+.lite :is(.glass-bar, .glass-sheet) { -webkit-backdrop-filter: none; backdrop-filter: none; }
+.lite .glass-bar { background: var(--bar-solid); }
+.lite .glass-sheet { background: var(--bar-solid); }
+@media (forced-colors: active) { .glass-text { -webkit-text-fill-color: currentColor; } .switch { appearance: auto; } .switch::before { display: none; } }
+dialog[open] { animation: rise 0.18s ease-out; }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+.arc { transition: stroke-dashoffset 0.6s ease-out, stroke-dasharray 0.6s ease-out; }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
